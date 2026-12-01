@@ -1,5 +1,5 @@
 # Mails vague Moyen-Orient du 01/12/2026
-import sys, json; sys.path.insert(0, '/home/claude/goualart/piscine/_outils')
+import sys, json, html as H; sys.path.insert(0, '/home/claude/goualart/piscine/_outils')
 from mail_templates import signature_html, signature_text
 OUT = '/tmp/claude-0/-home-claude-goualart/d5ac0f25-62dc-5fa5-b357-0272d3447ed9/scratchpad/mails.json'
 RAW = 'https://raw.githubusercontent.com/mane458957-maker/goualart/main/'
@@ -28,7 +28,7 @@ for p in P:
             f'<p style="margin:18px 0"><a href="{url}"><img src="cid:apercu" alt="{btn}" width="560" style="width:100%;max-width:560px;border-radius:12px;border:1px solid #e3e8ee;display:block"></a></p>'
             f'<p style="margin:18px 0"><a href="{url}" style="background:#2bb3c0;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:bold;display:inline-block">{btn}</a></p>'
             f'<p>{weak}</p><p>{offer}</p><p>{end}</p>{signature_html("en")}</div>')
-    text = f"Hello,\n\n{p1}\n" + ''.join(f"- {f}\n" for f in feats) + f"\n{btn}: {url}\n\n{weak}\n\n{offer_t}\n\n{end_t}\n\n{signature_text('en')}\n"
+    text = f"Hello,\n\n{p1}\n" + ''.join(f"- {f}\n" for f in feats) + f"\n{btn}: {url}\n\n{H.unescape(weak)}\n\n{offer_t}\n\n{end_t}\n\n{signature_text('en')}\n"
     assert 'Mohammed' not in html + text
     out.append(dict(slug=slug, to=to, subject=subj, html=html, text=text,
         attachments=[{"filename":"apercu.jpg","url":RAW+f"piscine/{slug}/apercu.jpg","contentId":"apercu"},
