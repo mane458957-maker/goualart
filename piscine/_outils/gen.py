@@ -26,7 +26,8 @@ def sub1(s, pat, rep, label, flags=re.S):
 
 def build(P):
     us = P['lang'] == 'us'
-    s = open(f"{ROOT}/{'index-en.html' if us else 'index.html'}").read()
+    es = P['lang'] == 'es'
+    s = open(f"{ROOT}/{'index-en.html' if us else ('index-es.html' if es else 'index.html')}").read()
     for a, b in [('"frames/f_"', '"../frames/f_"'), ('"frames-pc/f_"', '"../frames-pc/f_"'), ('src="villa/', 'src="../villa/'), ('"formes/', '"../formes/')]:
         if a not in s: print("INTROUVABLE:", a)
         s = s.replace(a, b)
@@ -41,14 +42,14 @@ def build(P):
     s = s.replace('AQUA<span>VILLA</span></a>', P['logoHtml'] + '</a>').replace('data-c="logoHtml">AQUA<span>VILLA</span>', 'data-c="logoHtml">' + P['logoHtml'])
     s = sub1(s, r'<div class="tagline" id="tagline">.*?</div>', f'<div class="tagline" id="tagline">{P["hero"]}</div>', 'hero')
     s = sub1(s, r'<div class="subtag" id="subtag"><span data-c="city">[^<]*</span> · [^<]*</div>', f'<div class="subtag" id="subtag"><span data-c="city">{P["city"].replace("&","&amp;")}</span> · {P["subtag"]}</div>', 'subtag')
-    s = sub1(s, r'<div class="eyebrow rv">(?:Constructeur depuis|Pool builder since) <span data-c="since">2009</span></div>\s*<h2 class="rv">[^<]*</h2>\s*<p class="lead rv">[^<]*</p>',
+    s = sub1(s, r'<div class="eyebrow rv">(?:Constructeur depuis|Pool builder since|Constructores desde) <span data-c="since">2009</span></div>\s*<h2 class="rv">[^<]*</h2>\s*<p class="lead rv">[^<]*</p>',
              f'<div class="eyebrow rv">{P["eyebrow"]}</div>\n    <h2 class="rv">{P["about_h2"]}</h2>\n    <p class="lead rv">{P["about_lead"]}</p>', 'about')
     for i, (st, lb) in enumerate(P['stats']):
-        s = sub1(s, r'<div><strong(?: data-count="\d+")?>[^<]*</strong><span>(?:piscines construites|ans d\'expérience|garantie décennale|pour votre devis|pools built|years of experience|structural warranty|for your quote)</span></div>',
+        s = sub1(s, r'<div><strong(?: data-count="\d+")?>[^<]*</strong><span>(?:piscines construites|ans d\'expérience|garantie décennale|pour votre devis|pools built|years of experience|structural warranty|for your quote|piscinas construidas|años de experiencia|garantía estructural|para su presupuesto)</span></div>',
                  f'<div><strong>{st}</strong><span>{lb}</span></div>', f'stat{i}')
-    s = sub1(s, r'(<div class="eyebrow rv">(?:Nos savoir-faire|What we do)</div>\s*<h2 class="rv">)[^<]*(</h2>)', None, 'svc h2') if False else s
-    s = re.sub(r'(<div class="eyebrow rv">(?:Nos savoir-faire|What we do)</div>\s*<h2 class="rv">)[^<]*(</h2>)', lambda m: m.group(1) + P['svc_h2'] + m.group(2), s, count=1)
-    cpat = r'<h3>(?:Piscine béton sur-mesure|Piscine coque|Rénovation|Entretien &amp; équipements|Custom concrete pools|Fibreglass pools|Renovation|Maintenance &amp; equipment)</h3><p>[^<]*</p><div class="price">[^<]*</div>'
+    s = sub1(s, r'(<div class="eyebrow rv">(?:Nos savoir-faire|What we do|Lo que hacemos)</div>\s*<h2 class="rv">)[^<]*(</h2>)', None, 'svc h2') if False else s
+    s = re.sub(r'(<div class="eyebrow rv">(?:Nos savoir-faire|What we do|Lo que hacemos)</div>\s*<h2 class="rv">)[^<]*(</h2>)', lambda m: m.group(1) + P['svc_h2'] + m.group(2), s, count=1)
+    cpat = r'<h3>(?:Piscine béton sur-mesure|Piscine coque|Rénovation|Entretien &amp; équipements|Custom concrete pools|Fibreglass pools|Renovation|Maintenance &amp; equipment|Piscinas de obra a medida|Piscinas de poliéster|Reformas|Mantenimiento y equipos)</h3><p>[^<]*</p><div class="price">[^<]*</div>'
     ms = list(re.finditer(cpat, s))
     if len(ms) < len(P['services']): print("INTROUVABLE: cartes", len(ms))
     for m, (h, p, pr) in reversed(list(zip(ms, P['services']))):
@@ -57,7 +58,7 @@ def build(P):
     s = sub1(s, r'<div>📍 <span data-c="address">[^<]*</span></div>', f'<div>📍 <span data-c="address">{P["address"]}</span></div>' + ''.join(f'\n        <div>{x}</div>' for x in P.get('extra_contact', [])), 'address div')
     s = sub1(s, r'<span data-c="email" data-href="mailto">[^<]*</span>|<a data-c="email" data-href="mailto">[^<]*</a>', f'<a data-c="email" data-href="mailto">{P["email"]}</a>', 'email vis')
     s = s.replace('06 00 00 00 00', P['phone']).replace('<span data-c="name">AquaVilla</span>', '<span data-c="name">'+P['name']+'</span>')
-    s = sub1(s, r'· (?:Constructeur de piscines|Swimming pool builder)</div><div>[^<]*</div></div></footer>', f'· {P["footer1"]}</div><div>{P["footer2"]}</div></div></footer>', 'footer')
+    s = sub1(s, r'· (?:Constructeur de piscines|Swimming pool builder|Construcción de piscinas)</div><div>[^<]*</div></div></footer>', f'· {P["footer1"]}</div><div>{P["footer2"]}</div></div></footer>', 'footer')
     # créations
     cr = P.get('creations', [])
     cjs = "  creations: [],\n" if len(cr) < 6 else "  creations: [\n" + ",\n".join(f'    {{ title:{js(t)}, place:{js(pl)}, img:{js(u)} }}' for t, pl, u in cr[:8]) + "\n  ],\n"
@@ -82,6 +83,10 @@ def build(P):
         s = sub1(s, r"  reviews: \[\n.*?\n  \],\n", rv, 'reviews')
         if not P.get('models'):
             s = s.replace('dims:"10 × 5 m"', 'dims:"33 × 16 ft"').replace('dims:"9 × 4.5 m"', 'dims:"30 × 15 ft"').replace('dims:"10 × 6 m"', 'dims:"33 × 20 ft"').replace('dims:"5 × 3 m"', 'dims:"16 × 10 ft"').replace('dims:"8 × 4 m"', 'dims:"26 × 13 ft"').replace('dims:"9 × 5 m"', 'dims:"30 × 16 ft"')
+    if es:
+        cities = P['es_places']
+        for i, old in enumerate(["Marbella", "Estepona", "Mijas", "Sotogrande", "Benahavís", "Benalmádena", "Nerja", "Fuengirola", "Torremolinos"]):
+            s = s.replace(f'city:"{old}"', f'city:{js(cities[i % len(cities)])}').replace(f'place:"{old}"', f'place:{js(cities[i % len(cities)])}')
     s = s.replace(".bigLogo span{color:var(--aqua2)}", ".bigLogo span{color:var(--aqua2)}\n.bigLogo{font-size:clamp(40px,9vw,120px)!important;white-space:nowrap}", 1)
     # logo image : P['logo'] = {"url": "...", "mode": "pastille" (couleur ou fond blanc) | "blanc" (logo blanc, sans filtre)}
     if P.get('logo') and P['logo'].get('url'):
@@ -100,6 +105,7 @@ def build(P):
     # contrôles
     bad = ['AquaVilla', 'AQUAVILLA', 'aquavilla', 'Côte d', 'Alpes-Maritimes', '12 avenue des Pins', 'AED', 'Palm Jumeirah', 'Dubai']
     if us: bad += ['Appeler', 'Mosaïque', 'Devis', ' piscine', 'piscine"', ' m"']
+    if es: bad += ['Appeler', 'Mosaïque', 'Devis', 'Côte d', 'Nice', 'Construction', 'Rénovation', 'Entretien']
     for b in bad:
         if b in s: print(P['slug'], "RESTE:", b, s.count(b))
     print("ok", P['slug'])

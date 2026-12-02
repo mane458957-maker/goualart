@@ -38,3 +38,9 @@ Structure : salutation → « j'ai pris la liberté de refaire votre site » + c
 ## Signature : JAMAIS de prénom
 Ne jamais écrire « Mohammed » ni « Mohammed Goual » dans les mails ou messages (demande du 25/11/2026).
 Fin de mail FR : « Bien cordialement,<br>L'équipe Goual Studio » ; EN : « Best regards,<br>The Goual Studio team ». Puis la signature de mail_templates.py.
+
+## Espagne (ajout du 02/12/2026)
+- Template ESPAGNOL : `piscine/index-es.html` (généré par `make_es.py` depuis `index.html` ; relancer make_es.py si index.html change).
+- `gen.py` : `"lang": "es"` → part de index-es.html. Champ obligatoire `es_places` (6 villes/quartiers réels de la zone du client, remplacent les villes d'exemple Marbella, Mijas… des avis et créations). Prix des cartes : « Presupuesto gratis » / « Bajo presupuesto ». Dimensions en mètres avec virgule (« 8 × 4 m », « 9 × 4,5 m »).
+- Vérifier qu'il ne reste ni français, ni « AquaVilla », ni villes d'exemple incohérentes avec la région du client.
+- Mail : signature `mail_templates.py` langue "es" (+33 6 59 03 94 38). Vouvoiement espagnol (usted). Objet « <Empresa>: una web premium para sus piscinas ». Corps : « Buenos días: Me he tomado la libertad de rediseñar su web… » + ce que fait la démo + aperçu cliquable + bouton « Ver la demo de <Empresa> » + « Oferta actual: 500 € IVA incluido, con retoques según sus preferencias, conexión de su dominio y de su correo; opciones a convenir » + un point faible concret avec tact + « Quedo a su disposición para comentarlo por teléfono o WhatsApp. » + « Un cordial saludo,<br>El equipo de Goual Studio » + signature.
