@@ -1,0 +1,850 @@
+[
+ {
+  "lang": "fr",
+  "slug": "aquattitude",
+  "name": "Aquattitude",
+  "title": "Aquattitude — Pisciniste à Saint-Jean-de-Marsacq, Landes et Pays basque",
+  "meta": "Aquattitude construit et rénove des piscines bois, aluminium et béton à Saint-Jean-de-Marsacq, dans les Landes et au Pays basque. Terrasses bois, sécurité, équipements et aménagements extérieurs.",
+  "logoHtml": "Aqua<span>ttitude</span>",
+  "city": "Saint-Jean-de-Marsacq",
+  "zone": "Les Landes et le Pays basque",
+  "phone": "05 58 77 25 93",
+  "email": "",
+  "address": "164 route de Travaillons, 40230 Saint-Jean-de-Marsacq",
+  "whatsapp": "",
+  "hero": "Votre piscine et votre terrasse,<br><em>du Pays basque aux Landes.</em>",
+  "subtag": "Piscines bois, aluminium &amp; béton · Terrasses · Rénovation",
+  "eyebrow": "Pisciniste à Saint-Jean-de-Marsacq · Landes",
+  "about_h2": "Une entreprise familiale installée dans les Landes depuis 20 ans",
+  "about_lead": "Aquattitude est dirigée par Karine et Jean-Marc Roze. Ancien paysagiste sur de grands chantiers (Mémorial de Caen, Disneyland, Parc Astérix, La Défense), Jean-Marc s'est formé au métier de pisciniste ; Karine gère les fournisseurs, les devis et le suivi des clients. Installée à Saint-Jean-de-Marsacq depuis 20 ans, l'équipe, rejointe en 2019 par Luc, titulaire du Brevet professionnel des métiers de la piscine, construit des piscines bois, aluminium et béton, des terrasses bois et des aménagements extérieurs.",
+  "stats": [
+   [
+    "20 ans",
+    "Dans les Landes"
+   ],
+   [
+    "4,8",
+    "Note Google"
+   ],
+   [
+    "54",
+    "Avis Google"
+   ],
+   [
+    "3",
+    "Piscines : bois, alu, béton"
+   ]
+  ],
+  "svc_h2": "Piscines, terrasses et aménagements extérieurs",
+  "services": [
+   [
+    "Construction de piscines",
+    "Piscines bois en kit (enterrées, semi-enterrées ou hors-sol), piscines à structure aluminium et piscines béton, de l'étude au « prêt à plonger ».",
+    "Devis gratuit"
+   ],
+   [
+    "Rénovation",
+    "Remise à neuf de bassins existants : liner, équipements, passage au sel, remplacement de piscines hors-sol.",
+    "Devis gratuit"
+   ],
+   [
+    "Terrasses bois",
+    "Terrasses en bois exotique ou résineux autour du bassin et de la maison.",
+    "Sur devis"
+   ],
+   [
+    "Sécurité &amp; aménagements",
+    "Volets et couvertures de sécurité, pergolas, abris, clôtures, murets et service après-vente.",
+    "Sur devis"
+   ]
+  ],
+  "zone_lead": "Basés à Saint-Jean-de-Marsacq, on intervient dans <span data-c=\"zone\">les Landes et le Pays basque</span>.",
+  "footer1": "Aquattitude — Piscines &amp; Terrasses",
+  "footer2": "Saint-Jean-de-Marsacq",
+  "extra_contact": [
+   "🕘 Lun–ven : 8h–12h, 14h–18h30",
+   "👤 Karine et Jean-Marc Roze, gérants"
+  ],
+  "score": [
+   "4,8",
+   "54 avis Google"
+  ],
+  "creations": [
+   [
+    "Piscine bois et terrasse",
+    "Landes",
+    "https://www.aquattitude-sarl.fr/uploadfiles/photos_pages_boostraps/piscine_et_terrasse_bois_aquattitude.jpg"
+   ],
+   [
+    "Piscine béton rectangulaire",
+    "Pays basque",
+    "https://www.aquattitude-sarl.fr/uploadfiles/photos_pages_boostraps/piscine_beton_rectangulaire_pays_basque_aquattitude.jpg"
+   ],
+   [
+    "Piscine aluminium et volet de sécurité",
+    "Saint-Jean-de-Marsacq",
+    "https://www.aquattitude-sarl.fr/uploadfiles/blog/Saint-jean-marsacq/saint-jean-marsacq-aquattitude-piscine-volet.jpg"
+   ],
+   [
+    "Terrasse bois autour de la piscine",
+    "Saint-Jean-de-Marsacq",
+    "https://www.aquattitude-sarl.fr/uploadfiles/blog/Saint-jean-marsacq/saint-jean-marsacq-aquattitude-terrasse.jpg"
+   ],
+   [
+    "Piscine bois",
+    "Hossegor",
+    "https://www.aquattitude-sarl.fr/uploadfiles/photos_pages_boostraps/PiscineboisHossegor.jpg"
+   ],
+   [
+    "Piscine bois sur terrasse bois",
+    "Capbreton",
+    "https://www.aquattitude-sarl.fr/uploadfiles/photos_pages_boostraps/Piscineboiscapbreton.JPG"
+   ],
+   [
+    "Piscine hors-sol et terrasse bois",
+    "Orthez",
+    "https://www.aquattitude-sarl.fr/uploadfiles/photos_pages_boostraps/Piscine_hors_sol_et_terrasse_bois_Orthez__.jpg"
+   ],
+   [
+    "Piscine bois semi-enterrée",
+    "Pays basque",
+    "https://www.aquattitude-sarl.fr/uploadfiles/photos_300px_boostrap/piscine_bois_semi-enterree_pays_basque_aquattitude.jpg"
+   ]
+  ],
+  "models": [
+   [
+    "Piscine aluminium (Saint-Jean-de-Marsacq)",
+    "9 × 4 m",
+    9,
+    4
+   ]
+  ],
+  "logo": {
+   "url": "https://www.aquattitude-sarl.fr/business/images/17691139640logo-aquattitude-piscine-terrasse.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://www.aquattitude-sarl.fr/",
+   "avis": 54,
+   "note": 4.8,
+   "source_avis": "Fiche PagesJaunes https://www.pagesjaunes.fr/pros/09543809 (bloc Google : 4,8/5, 54 avis ; liste PJ Landes identique). Le site affiche « 4,9/5 » Google. Vérifié le 02/12/2026.",
+   "contact": "Jean-Marc et Karine Roze (gérants, page À propos)",
+   "instagram": "https://www.instagram.com/aquattitude_sarl/",
+   "facebook": "http://www.facebook.com/aquattitudesarl/",
+   "formulaire": "https://www.aquattitude-sarl.fr/nous-contacter",
+   "whatsapp": null,
+   "point_faible": "Sur l'accueil, le bloc rénovation affiche une phrase tronquée (« Nous lesVous avez déjà ce qu'il vous faut »), et sur la page À propos la photo de Luc reprend celle de Jean-Marc, avec sa légende.",
+   "remarque": "Site sur modèle d'abonnement Pictomatic / Diabolo V.11 (générateur Seomedias), copyright 2026, mise en page responsive mais répétitive (menu dupliqué, formulaire de rappel deux fois). Aucun email affiché nulle part : seulement un formulaire « Par mail ». PJ indique aussi un portable 06 84 37 38 31 (non affiché sur le site, donc pas de WhatsApp). Ancienneté incohérente sur le site (15, 20, 25 et 30 ans selon les pages) ; badge « 20 ans » utilisé, d'où la stat « 20 ans dans les Landes ». Alt d'images au nom d'une autre société (« Lavignotte Carrière et travaux publics à Labenne »). Membre FPP (logo « FFP »). Le modèle 9 × 4 m vient de l'article de blog Saint-Jean-de-Marsacq ; la gamme bois (Wood-line) n'a pas de dimensions. Les services 3-4 sont reformulés d'après les pages Terrasses et Aménagements. Société créée le 02/01/2006 (PJ).",
+   "creation": "2006-01-02"
+  }
+ },
+ {
+  "lang": "us",
+  "slug": "thompson-pools",
+  "name": "Thompson Pools",
+  "title": "Thompson Pools — Pool builder &amp; pool supplies in Statesboro, Southeast Georgia",
+  "meta": "Thompson Pools &amp; Supplies is a third-generation family business in Statesboro, GA: custom vinyl liner, concrete and fiberglass pools, remodels, maintenance and a full retail pool store.",
+  "logoHtml": "Thompson <span>Pools</span>",
+  "city": "Statesboro",
+  "zone": "Statesboro and Southeast Georgia",
+  "phone": "(912) 764-3442",
+  "email": "info@thompsonpoolsinc.com",
+  "address": "29 North Zetterower Ave., Statesboro, GA 30458",
+  "whatsapp": "",
+  "hero": "The Thompson family pool started it all.<br><em>Now we build yours.</em>",
+  "subtag": "Vinyl liner · Concrete · Fiberglass · Remodels · Pool store",
+  "eyebrow": "Pool builder · Statesboro, GA",
+  "about_h2": "A third-generation family pool company in Statesboro",
+  "about_lead": "Thompson Pools began with the Thompson family's own pool in Statesboro, Georgia: friends asked for one too, and the business grew from there. A retail store followed a few years later. Today the third-generation family business employs over 20 people, and every job by its construction division is done by Thompson Pools employees, not subcontractors. It builds custom vinyl liner pools with Latham polymer wall systems, as well as concrete and fiberglass pools.",
+  "stats": [
+   [
+    "3rd",
+    "Generation family business"
+   ],
+   [
+    "20+",
+    "Employees"
+   ],
+   [
+    "82",
+    "Google reviews"
+   ],
+   [
+    "3",
+    "Pool types: vinyl, concrete, fiberglass"
+   ]
+  ],
+  "svc_h2": "New pools, remodels and everything after",
+  "services": [
+   [
+    "Custom Pool Construction",
+    "Vinyl liner pools on Latham polymer wall systems, custom concrete pools and fiberglass pools, built by our own crews.",
+    "Free estimate"
+   ],
+   [
+    "Pool Remodels",
+    "Updates for older pools: new liners, features, decks and equipment.",
+    "Free estimate"
+   ],
+   [
+    "Maintenance &amp; Cleaning",
+    "Pool service and cleaning from a team with over 50 years of combined experience.",
+    "On request"
+   ],
+   [
+    "Pool Store &amp; Outdoor Living",
+    "Chemicals, parts, floats and accessories, Primo ceramic grills, outdoor furniture and patios.",
+    "On request"
+   ]
+  ],
+  "zone_lead": "Based in Statesboro, we work across <span data-c=\"zone\">Statesboro and Southeast Georgia</span>.",
+  "footer1": "Thompson Pools &amp; Supplies · Family owned",
+  "footer2": "Statesboro, GA",
+  "extra_contact": [
+   "🕘 Mon–Fri: 9:30am–5:30pm · Sat: 9am–12pm",
+   "📍 29 North Zetterower Ave., Statesboro, GA 30458"
+  ],
+  "us_places": [
+   "Statesboro",
+   "Brooklet",
+   "Portal",
+   "Register",
+   "Metter",
+   "Sylvania"
+  ],
+  "creations": [
+   [
+    "Vinyl liner pool",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/2015-03-05-08.33.18.jpg"
+   ],
+   [
+    "Vinyl pool with tanning ledge",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/2015-03-05-08.35.31.jpg"
+   ],
+   [
+    "Kidney-shaped vinyl pool",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/2015-03-05-08.35.40.jpg"
+   ],
+   [
+    "Pool with waterfall and patio",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/2015-03-12-11.21.04.jpg"
+   ],
+   [
+    "Pool with water slide",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/271.jpg"
+   ],
+   [
+    "Pool with diving board",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/oval1.jpg"
+   ],
+   [
+    "Rectangular pool and patio",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/rectangle1.jpg"
+   ],
+   [
+    "Pool with grotto waterfall",
+    "Statesboro, GA",
+    "https://thompsonpoolsinc.com/wp-content/uploads/2015/03/cave4.jpg"
+   ]
+  ],
+  "logo": {
+   "url": "https://thompsonpoolsinc.com/wp-content/uploads/2015/04/Thompson-pools-logo-new.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://thompsonpoolsinc.com/",
+   "avis": 82,
+   "note": null,
+   "source_avis": "Birdeye https://reviews.birdeye.com/thompson-pools-supplies-156205176692823 : 88 avis au total dont 82 Google (note globale 4.1, note Google seule non affichée). Vérifié le 2026-12-02",
+   "contact": "",
+   "instagram": "",
+   "facebook": "https://www.facebook.com/Thompson-Pools-Supplies-Inc-257471398595/",
+   "formulaire": "https://thompsonpoolsinc.com/contact-us/",
+   "whatsapp": null,
+   "point_faible": "On the home page, the 'New Pool Construction & Remodels' button leads to the Maintenance page, and the Custom Concrete Pools page has no photos or description at all.",
+   "remarque": "WordPress + WPBakery / thème Elegant Themes, photos de 2015, aucun copyright. Email info@thompsonpoolsinc.com protégé par Cloudflare sur la page Contact (décodé depuis data-cfemail, vérifié). Dates contradictoires : « Since 1975 » (accueil), « since 1981 » (page vinyle), « over 36 years » (texte figé) ; article du Statesboro Herald : fondée en 1973 par Andrew Thompson et ses fils Pat et Raymond (Patrick Thompson = ventes/construction, Matt Thompson = service). C'est aussi un magasin de piscine (retail), mais la construction est une vraie activité (galerie vinyle de 17 photos, revendeur Latham). Coquilles : alt « Vinyl Linet Pool », « Simulated Brick Ediging », phrase « make their backyard dreams, reality ». Note Google inconnue → pas de champ score. Villes us_places = villes réelles autour de Statesboro, pas listées sur le site.",
+   "creation": "1973 (Statesboro Herald) ; le site dit 1975/1981"
+  }
+ },
+ {
+  "lang": "us",
+  "slug": "mandalay-pools-and-spas",
+  "name": "Mandalay Pools &amp; Spas",
+  "title": "Mandalay Pools &amp; Spas — Custom pool builder in Largo, Pinellas County",
+  "meta": "Mandalay Pools &amp; Spas designs and builds custom pools, spas and outdoor living spaces in Largo, FL, across Pinellas, Pasco and Hillsborough. 3D renderings, financing, state-certified contractor.",
+  "logoHtml": "Mandalay <span>Pools &amp; Spas</span>",
+  "city": "Largo",
+  "zone": "Pinellas, Pasco and Hillsborough counties",
+  "phone": "(727) 221-9255",
+  "email": "dukemendel@verizon.net",
+  "address": "9445 Ulmerton Road, Largo, FL 33771",
+  "whatsapp": "",
+  "hero": "Creating your dream oasis,<br><em>from design to first swim.</em>",
+  "subtag": "Design · Build · Relax · Financing available",
+  "eyebrow": "Pool builder · Largo, FL",
+  "about_h2": "Custom pools, spas and outdoor living in Pinellas County",
+  "about_lead": "Mandalay Pools and Spas offers personalized design services to create your dream oasis: after a first consultation, the team prepares a 3D representation of your backyard. Its skilled craftsmen then build the pool, spa and outdoor living space with attention to detail, and financing is available through Lyon Financial. State-certified pool contractor, license CPC1460451.",
+  "stats": [
+   [
+    "4.7",
+    "Google rating"
+   ],
+   [
+    "52",
+    "Google reviews"
+   ],
+   [
+    "3D",
+    "Backyard renderings"
+   ],
+   [
+    "CPC1460451",
+    "State-certified contractor"
+   ]
+  ],
+  "svc_h2": "Design, build, relax",
+  "services": [
+   [
+    "Custom Pool Design",
+    "Personalized design with a 3D representation of your backyard after the first consultation.",
+    "Free estimate"
+   ],
+   [
+    "Pool &amp; Spa Construction",
+    "Custom pools and spas built by skilled craftsmen who take pride in their work.",
+    "Free estimate"
+   ],
+   [
+    "Outdoor Living",
+    "Outdoor kitchens, fire pits and complete outdoor living spaces around the pool.",
+    "On request"
+   ],
+   [
+    "Pool Financing",
+    "Finance the pool of your dreams through Lyon Financial.",
+    "On request"
+   ]
+  ],
+  "zone_lead": "Based in Largo, we work across <span data-c=\"zone\">Pinellas, Pasco and Hillsborough counties</span>.",
+  "footer1": "Mandalay Pools &amp; Spas · Lic. CPC1460451",
+  "footer2": "Largo, FL",
+  "extra_contact": [
+   "📱 Cell: (813) 695-6966",
+   "📍 9445 Ulmerton Road, Largo, FL 33771"
+  ],
+  "us_places": [
+   "Largo",
+   "Clearwater",
+   "Seminole",
+   "St. Petersburg",
+   "Pinellas Park",
+   "Belleair"
+  ],
+  "score": [
+   "4.7",
+   "52 Google reviews"
+  ],
+  "creations": [
+   [
+    "Custom pool",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_ce0909879b6c477d9620b11c88260676~mv2.jpg"
+   ],
+   [
+    "Custom pool",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_0e03f9163b00483697887cab3f408933~mv2.jpg"
+   ],
+   [
+    "Custom pool",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_90deb0d76ed64914a8f1a279fe45274f~mv2.jpg"
+   ],
+   [
+    "Custom pool",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_8337763a6da247c69296472250cfffa1~mv2.jpg"
+   ],
+   [
+    "Pool project",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_6c3c3b717fd54e5faf79b84ff7a8f4ab~mv2.jpg"
+   ],
+   [
+    "Pool project",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_30afd11f1fba41458f072b980bb9f76d~mv2.jpg"
+   ],
+   [
+    "Pool project",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_a51fa4e50dab4153a231b20a6b0c2cc2~mv2.jpg"
+   ],
+   [
+    "Pool project",
+    "Pinellas County, FL",
+    "https://static.wixstatic.com/media/276ab5_d4cda56d30744ca693329f76c02517b4~mv2.jpg"
+   ]
+  ],
+  "logo": {
+   "url": "https://static.wixstatic.com/media/276ab5_cae071b433b54621a9c8f058dccb0064~mv2.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://www.mandalaypoolsandspas.com/",
+   "avis": 52,
+   "note": 4.7,
+   "source_avis": "PoolPad Clearwater list https://www.poolpad.com/pool-builders/clearwater-fl/ : 4.7 across 52 reviews (Google). Checked 2026-12-02",
+   "contact": "",
+   "instagram": "https://www.instagram.com/mandalaypoolsandspa/",
+   "facebook": "https://www.facebook.com/Mandalaypoolsandspas",
+   "formulaire": "",
+   "whatsapp": null,
+   "point_faible": "The site is a single Wix page with no menu, and its 'Explore', 'Learn More' and 'Get Started' buttons all just open an email to dukemendel@verizon.net instead of showing services or a quote form.",
+   "remarque": "Wix one-page, pas de copyright ni de menu. Email Verizon affiché en mailto sur le site (vérifié). Pas de page contact (formulaire vide) ; landing pages externes offer.mandalaypoolsandspas.com et enclosures.mandalaypoolsandspas.com (Mandalay Screens & Gutters). « Locations & Hours » sans horaires, titre financement « Lyons Financial Services » vs « Lyon Financial », og:site_name tronqué « Mandalay Pools And S. ». Le nom du dirigeant (probablement Duke Mendel, d'après l'email) n'est pas affiché : non utilisé. Photos de la galerie sans légende (titres génériques). Zone Pinellas/Pasco/Hillsborough tirée de leur compte X ; villes us_places réelles autour de Largo.",
+   "creation": ""
+  }
+ },
+ {
+  "lang": "us",
+  "slug": "pamlico-pool-company",
+  "name": "Pamlico Pool Company",
+  "title": "Pamlico Pool Company — Gunite &amp; vinyl pool builder in Milledgeville, Central Georgia",
+  "meta": "Pamlico Pool Company has designed and built gunite and vinyl pools in Milledgeville, GA since 1983, with service, repairs and maintenance across Central Georgia, Lake Oconee and Macon.",
+  "logoHtml": "Pamlico <span>Pool Company</span>",
+  "city": "Milledgeville",
+  "zone": "Central Georgia, from Lake Oconee to Macon",
+  "phone": "478-452-1003",
+  "email": "office@pamlicopools.com",
+  "address": "2585 North Columbia Street, Milledgeville, GA 31061",
+  "whatsapp": "",
+  "hero": "Let us create<br><em>the pool of your dreams.</em>",
+  "subtag": "Gunite · Vinyl · Service &amp; repair · Since 1983",
+  "eyebrow": "Pool builder · Milledgeville, GA",
+  "about_h2": "Middle Georgia's pool builder since 1983",
+  "about_lead": "Named after the Pamlico Sound in North Carolina, Pamlico Pool Company has been a leading pool company in Milledgeville since 1983. Curtis Cox, one of its original members, carries on the company's legacy as a pool designer and builder in Middle Georgia. The team designs and installs gunite and vinyl liner pools, then services, repairs and maintains them, guided by honesty and creativity.",
+  "stats": [
+   [
+    "1983",
+    "In Milledgeville since"
+   ],
+   [
+    "4.1",
+    "Google rating"
+   ],
+   [
+    "94",
+    "Google reviews"
+   ],
+   [
+    "2",
+    "Pool types: gunite &amp; vinyl"
+   ]
+  ],
+  "svc_h2": "Design, installation and care",
+  "services": [
+   [
+    "Gunite Pools",
+    "Custom gunite pools designed and built for your backyard.",
+    "Free estimate"
+   ],
+   [
+    "Vinyl Liner Pools",
+    "Poured concrete walls 10 inches thick, PVC plumbing, hand-troweled floor and extra-heavy gauge vinyl liner.",
+    "Free estimate"
+   ],
+   [
+    "Pool Service &amp; Repair",
+    "Service, renovation and repairs for existing pools.",
+    "On request"
+   ],
+   [
+    "Maintenance &amp; Covers",
+    "Pool maintenance, pool covers, accessories and maintenance items.",
+    "On request"
+   ]
+  ],
+  "zone_lead": "Based in Milledgeville, we work across <span data-c=\"zone\">Central Georgia, from Lake Oconee to Macon</span>.",
+  "footer1": "Pamlico Pool Company · Since 1983",
+  "footer2": "Milledgeville, GA",
+  "extra_contact": [
+   "🕘 Mon–Fri: 8:30am–5:30pm",
+   "✉️ service@pamlicopools.com (service, renovation, repairs)",
+   "👤 Curtis Cox"
+  ],
+  "us_places": [
+   "Milledgeville",
+   "Lake Oconee",
+   "Eatonton",
+   "Greensboro",
+   "Macon",
+   "Gray"
+  ],
+  "score": [
+   "4.1",
+   "94 Google reviews"
+  ],
+  "creations": [],
+  "logo": {
+   "url": "https://irp.cdn-website.com/e42e88a4/dms3rep/multi/opt/LOGO-FINAL-360w.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://www.pamlicopools.com/",
+   "avis": 94,
+   "note": 4.1,
+   "source_avis": "PoolPad Macon builder profiles (e.g. https://www.poolpad.com/pros/a-g-pools-spas-macon-ga/, nearby builders block): Pamlico Pool Company Inc, Milledgeville, 4.1 across 94 reviews. Checked 2026-12-02",
+   "contact": "Curtis Cox (one of the original members, home page)",
+   "instagram": "https://www.instagram.com/pamlicopoolcompany/",
+   "facebook": "https://www.facebook.com/pamlicopools/",
+   "formulaire": "https://www.pamlicopools.com/contact",
+   "whatsapp": null,
+   "point_faible": "The 'Areas We Serve' menu item is a dead '#' link, and its dropdown labels the Greensboro page 'Swimming Pool Builder Greensboro GA' while the other entries are plain town names.",
+   "remarque": "Site template Duda/Thryv (irp.cdn-website.com), sans copyright. Trois emails affichés : office@ (devis piscines neuves, retenu), customerservice@ (entretien), service@ (réparations). Galeries photo chargées en lazy-load : URLs d'images non récupérables → creations []. Horaires affichés en double + mention « By Appointment Only » contradictoire. Nom variable : Pamlico Pools / Pamlico Pool Company / Pamlico Pool Co Inc. Rôle actuel de Curtis Cox (propriétaire ?) non précisé.",
+   "creation": "1983"
+  }
+ },
+ {
+  "lang": "us",
+  "slug": "azure-pools",
+  "name": "Azure Pools &amp; Spas",
+  "title": "Azure Pools &amp; Spas — Inground &amp; above-ground pools in Sanford, Central North Carolina",
+  "meta": "Azure Pools &amp; Spas is a family-owned pool company in Sanford, NC, founded in 2001 by Steve Underwood: inground and above-ground pools, liner replacement, spas, service and water testing.",
+  "logoHtml": "Azure <span>Pools &amp; Spas</span>",
+  "city": "Sanford",
+  "zone": "Sanford and Central North Carolina",
+  "phone": "(919) 774-5990",
+  "email": "info@azurepoolsonline.com",
+  "address": "802 Wicker Street, Sanford, NC 27330",
+  "whatsapp": "",
+  "hero": "Let us help make<br><em>your backyard dreams come true.</em>",
+  "subtag": "Inground · Above ground · Spas · Owner on every job",
+  "eyebrow": "Pool builder · Sanford, NC",
+  "about_h2": "Family owned in Sanford since 2001",
+  "about_lead": "Steve Underwood opened Azure Pools in Sanford in 2001 and is still on every job. The family-owned, locally operated company has completed more than 3,400 pool installations and 1,800 liner replacements, with over 40 years of combined experience. It designs and installs custom inground pools, including Barrier Reef fiberglass pools, and above-ground pools, and is licensed, bonded and insured.",
+  "stats": [
+   [
+    "2001",
+    "Founded by Steve Underwood"
+   ],
+   [
+    "3,400+",
+    "Pool installations"
+   ],
+   [
+    "1,800+",
+    "Liner replacements"
+   ],
+   [
+    "4.6",
+    "Google rating"
+   ]
+  ],
+  "svc_h2": "From the dig to the first swim",
+  "services": [
+   [
+    "Inground Pools",
+    "Custom inground pools, including Barrier Reef fiberglass pools, designed around your property and built with the owner on site.",
+    "Free estimate"
+   ],
+   [
+    "Above Ground Pools",
+    "Above-ground pool sales and installation.",
+    "Free estimate"
+   ],
+   [
+    "Spas &amp; Hot Tubs",
+    "Spas and hot tubs for your backyard.",
+    "On request"
+   ],
+   [
+    "Service, Liners &amp; Water Testing",
+    "Liner replacement, pool service and repair, and complete water analysis with chemical recommendations.",
+    "On request"
+   ]
+  ],
+  "zone_lead": "Based in Sanford, we work across <span data-c=\"zone\">Sanford and Central North Carolina</span>.",
+  "footer1": "Azure Pools &amp; Spas · Family owned since 2001",
+  "footer2": "Sanford, NC",
+  "extra_contact": [
+   "🕘 Mon–Fri: 8am–6pm · Sat: 8am–3pm",
+   "👤 Steve Underwood, founder"
+  ],
+  "us_places": [
+   "Sanford",
+   "Lillington",
+   "Broadway",
+   "Pittsboro",
+   "Carthage",
+   "Southern Pines"
+  ],
+  "score": [
+   "4.6",
+   "67 Google reviews"
+  ],
+  "creations": [],
+  "logo": {
+   "url": "https://irp.cdn-website.com/2c1034ca/dms3rep/multi/opt/azure4-53fdd1dd-323w.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://www.azurepoolsonline.com/",
+   "avis": 67,
+   "note": 4.6,
+   "source_avis": "PoolPad Fayetteville list https://www.poolpad.com/pool-builders/fayetteville-nc/ : Azure Pools, Sanford, 4.6 across 67 reviews (Google). Checked 2026-12-02",
+   "contact": "Steve Underwood (founder, About page)",
+   "instagram": "",
+   "facebook": "https://www.facebook.com/AzurePoolsSpas/",
+   "formulaire": "https://www.azurepoolsonline.com/contact",
+   "whatsapp": null,
+   "point_faible": "The page title spells the town 'Sandford, NC', and the About page has several typos ('reflection of it's owner', 'Thank your for visiting', 'click one the contact buttons').",
+   "remarque": "Site template Thryv/Duda, sans copyright ; texte À propos figé (« After 21 years » → écrit vers 2022 ; méta « over 30 years »). Membre du réseau de poseurs Barrier Reef Pools (fabricant de coques fibre, pas une franchise) ; la fiche Barrier Reef dit que Steve Underwood pose des piscines depuis 1985. Gros volume d'hors-sol : vérifier que l'enterré est bien central (page Inground dédiée). Galerie : URLs d'images non exposées (une seule récupérée) → creations []. Le site ne liste aucune ville : us_places = villes réelles du centre de la Caroline du Nord, formulation générale. Également « Sandford » dans toutes les légendes de la galerie.",
+   "creation": "2001"
+  }
+ },
+ {
+  "lang": "us",
+  "slug": "central-florida-swimming-pools",
+  "name": "Central Florida Swimming Pools",
+  "title": "Central Florida Swimming Pools — Custom concrete pools in Ocala since 1968",
+  "meta": "Central Florida Swimming Pools Inc. has built custom in-ground concrete pools from the same Ocala, FL location since 1968: vanishing edge, lap and lagoon pools, remodeling, weekly cleaning and a showroom.",
+  "logoHtml": "Central Florida <span>Swimming Pools</span>",
+  "city": "Ocala",
+  "zone": "Ocala and Marion County",
+  "phone": "352-629-7701",
+  "email": "cfspools@yahoo.com",
+  "address": "506 South Magnolia Ave., Ocala, FL 34471",
+  "whatsapp": "",
+  "hero": "Custom concrete pools in Ocala,<br><em>from the same family since 1968.</em>",
+  "subtag": "Custom pools · Remodeling · Weekly cleaning · Showroom",
+  "eyebrow": "Pool builder · Ocala, FL",
+  "about_h2": "Family owned at the same Ocala address since 1968",
+  "about_lead": "Central Florida Swimming Pools Inc. is a family-owned and operated, state-certified pool contractor (CPC029635) that has worked from the same Ocala location since 1968. It designs each in-ground concrete pool individually, from classic rectangles and lap pools to vanishing edge pools and tropical lagoons, with efficient filtration, sanitation, lighting and automation. Its showroom displays tile, pavers, travertine, water features, fire pits and a working pool.",
+  "stats": [
+   [
+    "1968",
+    "Same Ocala location since"
+   ],
+   [
+    "4.5",
+    "Google rating"
+   ],
+   [
+    "71",
+    "Google reviews"
+   ],
+   [
+    "CPC029635",
+    "State-certified contractor"
+   ]
+  ],
+  "svc_h2": "Designed one pool at a time",
+  "services": [
+   [
+    "Custom Concrete Pools",
+    "Classic rectangles, vanishing edge, lap pools and tropical lagoons, each designed individually.",
+    "Free estimate"
+   ],
+   [
+    "Pool Remodeling",
+    "Resurfacing, tile replacement and complete pool removal and replacement.",
+    "Free estimate"
+   ],
+   [
+    "Weekly Pool Cleaning",
+    "Weekly cleaning service in Ocala and nearby communities.",
+    "On request"
+   ],
+   [
+    "Showroom &amp; Features",
+    "Tile, pavers, travertine, waterfalls, fire pits and equipment to see in person.",
+    "On request"
+   ]
+  ],
+  "zone_lead": "Based in Ocala, we work across <span data-c=\"zone\">Ocala and Marion County</span>.",
+  "footer1": "Central Florida Swimming Pools Inc. · Since 1968",
+  "footer2": "Ocala, FL",
+  "extra_contact": [
+   "🕘 Office &amp; showroom: Mon–Fri, 9am–4pm",
+   "📍 506 South Magnolia Ave., Ocala, FL 34471"
+  ],
+  "us_places": [
+   "Ocala",
+   "Belleview",
+   "Dunnellon",
+   "Silver Springs",
+   "Summerfield",
+   "The Villages"
+  ],
+  "score": [
+   "4.5",
+   "71 Google reviews"
+  ],
+  "creations": [
+   [
+    "Pool and spa with Ricorock coping",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/2024-07-11-10.49.59-Copy-scaled.jpg"
+   ],
+   [
+    "Pool and spa with 360° overflow",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/20220421_111752-Copy-scaled.jpg"
+   ],
+   [
+    "Vanishing edge pool",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/2020-01-23-10.46.47-Copy-scaled.jpg"
+   ],
+   [
+    "Lazy river pool with paver deck",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/2025-01-22-13.55.57-Copy-scaled.jpg"
+   ],
+   [
+    "Pool and spa with waterfall",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/2025-02-07-14.37.00-Copy-scaled.jpg"
+   ],
+   [
+    "Pool with Ricorock waterfall",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/2025-07-03-16.20.25-Copy-scaled.jpg"
+   ],
+   [
+    "Pool, spa and sun shelf",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/20220218_110036-Copy-scaled.jpg"
+   ],
+   [
+    "Pool and spa with paver deck",
+    "Ocala, FL",
+    "https://centralfloridaswimmingpools.com/wp-content/uploads/photo-gallery/imported_from_media_libray/2024-12-19-15.48.56-Copy-scaled.jpg"
+   ]
+  ],
+  "logo": {
+   "url": "https://centralfloridaswimmingpools.com/wp-content/uploads/2016/08/cropped-Central-Florida-Swimming-Pools.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://centralfloridaswimmingpools.com/",
+   "avis": 71,
+   "note": 4.5,
+   "source_avis": "PoolPad Gainesville list https://www.poolpad.com/pool-builders/gainesville-fl/ : Central Florida Swimming Pools, Ocala, 4.5 across 71 reviews (Google). Checked 2026-12-02",
+   "contact": "",
+   "instagram": "",
+   "facebook": "https://www.facebook.com/centralfloridaswimmingpools/",
+   "formulaire": "https://centralfloridaswimmingpools.com/contact/",
+   "whatsapp": null,
+   "point_faible": "On the Contact page the social icons show up as raw code text instead of icons, and the 'About Us' link in the menu simply leads back to the home page.",
+   "remarque": "WordPress avec le thème gratuit « Coral Dark » (crédit Coral Themes), pas de copyright, logo de 2016 + logo « 58th anniversary ». Email Yahoo affiché en texte sur la page Contact (vérifié). Galerie de 3 pages avec de vraies photos 2017-2025 (légendes de la galerie reprises) ; coquille « Pool w/Artistic Paver decx ». Lien tel:// non standard sur la page Contact. Zone et us_places = formulation générale (le site dit « Ocala and nearby communities »).",
+   "creation": "1968"
+  }
+ },
+ {
+  "lang": "us",
+  "slug": "desert-luxury-pools",
+  "name": "Desert Luxury Pools",
+  "title": "Desert Luxury Pools — Pool builder in Indio, Coachella Valley",
+  "meta": "Desert Luxury Pools builds, remodels and repairs swimming pools in Indio and across the Coachella Valley: gunite and fiberglass pools, plaster and PebbleTec finishes, equipment repairs and weekly service. 30 years of pool experience.",
+  "logoHtml": "Desert Luxury <span>Pools</span>",
+  "city": "Indio",
+  "zone": "the Coachella Valley, from Palm Springs to Indio and the high desert",
+  "phone": "(760) 388-0745",
+  "email": "office@desertluxurypools.com",
+  "address": "82680 Showcase Parkway, Ste 8, Indio, CA 92203",
+  "whatsapp": "",
+  "hero": "Your desert backyard,<br><em>finished with a luxury pool.</em>",
+  "subtag": "New pools · Remodels · Repairs · Weekly service",
+  "eyebrow": "Pool builder · Indio, CA",
+  "about_h2": "30 years of pool experience in the Coachella Valley",
+  "about_lead": "Desert Luxury Pools is an Indio pool company led by Pete Anderson, with 30 years of pool experience. The owner manages each pool project, from design consultation and planning to construction: gunite and concrete pools, fiberglass and semi-inground pools, infinity, hillside and plunge pools, saltwater systems, remodels, plaster and PebbleTec finishes, equipment repairs and weekly pool service. Licensed contractor #1060185, serving the whole Coachella Valley and the high desert.",
+  "stats": [
+   [
+    "30",
+    "Years of pool experience"
+   ],
+   [
+    "4.6",
+    "Google rating"
+   ],
+   [
+    "116",
+    "Google reviews"
+   ],
+   [
+    "#1060185",
+    "Licensed contractor"
+   ]
+  ],
+  "svc_h2": "From the first sketch to the weekly service",
+  "services": [
+   [
+    "New Pool Construction",
+    "Gunite and concrete, fiberglass and semi-inground pools, including infinity, hillside, plunge and saltwater designs.",
+    "Free estimate"
+   ],
+   [
+    "Pool Remodels &amp; Upgrades",
+    "New plaster and PebbleTec finishes, tile, coping and upgrades that bring an older pool back to life.",
+    "Free estimate"
+   ],
+   [
+    "Pool Repairs",
+    "Leak, pump, heater and filter repairs, and new or repaired equipment.",
+    "On request"
+   ],
+   [
+    "Weekly Pool Service",
+    "Recurring pool service to keep the water clean and balanced all year in the desert heat.",
+    "On request"
+   ]
+  ],
+  "zone_lead": "Based in Indio, we build across <span data-c=\"zone\">the Coachella Valley, from Palm Springs to Indio and the high desert</span>.",
+  "footer1": "Desert Luxury Pools · Lic. #1060185",
+  "footer2": "Indio, CA",
+  "extra_contact": [
+   "📍 82680 Showcase Parkway, Ste 8, Indio, CA 92203",
+   "✉️ office@desertluxurypools.com",
+   "👤 Pete Anderson, owner"
+  ],
+  "us_places": [
+   "Indio",
+   "Palm Desert",
+   "La Quinta",
+   "Palm Springs",
+   "Rancho Mirage",
+   "Indian Wells"
+  ],
+  "score": [
+   "4.6",
+   "116 Google reviews"
+  ],
+  "creations": [],
+  "logo": {
+   "url": "https://desertluxurypools.com/wp-content/uploads/2024/10/dlp-logo.png",
+   "mode": "pastille"
+  },
+  "meta_suivi": {
+   "site": "https://desertluxurypools.com/",
+   "avis": 116,
+   "note": 4.6,
+   "source_avis": "PoolPad Palm Desert pool builders list (https://www.poolpad.com/pool-builders/palm-desert-ca/): 4.6 across 116 reviews (PoolPad sources its counts from Google); the site itself shows a 4.6 Google rating without a count. Yelp shows 16 reviews. Checked 2026-12-02",
+   "contact": "Pete Anderson (owner, named on the company's Google Site)",
+   "instagram": "https://www.instagram.com/desertluxurypools/",
+   "facebook": "https://www.facebook.com/p/Desert-Luxury-Pools-100094637752635/",
+   "formulaire": "https://desertluxurypools.com/contact-us/",
+   "whatsapp": null,
+   "point_faible": "The home page still carries leftovers from a template: the 'Concrete / Gunite Pool Construction' section appears twice, the Financing link goes nowhere ('#'), and there are typos such as 'Out experts will contact…' and 'With a our company'.",
+   "remarque": "WordPress + Elementor 4.4.2 mis en ligne vers oct. 2024 (images wp-content/uploads/2024/10) : site pas vieux mais bâclé, visiblement monté sur un gabarit d'agence réutilisé (image résiduelle 'The-Austin-Pool-Builders-Google.png', meta twitter '@twitter' en placeholder, lien Blythe cassé avec '%20', lien 'Indio Pool Builders' qui renvoie à l'accueil, '12 semaines' contredit par la frise des étapes). Deux numéros : (760) 388-0745 (CTA principal / contact) et (760) 790-2065 (en-tête + Google Site). Email office@desertluxurypools.com affiché sur la page contact ; le Google Site de l'entreprise (https://sites.google.com/view/desert-luxury-pools/home) affiche un autre email, info@desertluxurypools.com, et nomme le dirigeant Pete Anderson. Les photos des créations sont les visuels .webp de l'accueil (noms en hash) : je n'ai pas pu vérifier visuellement que ce sont bien leurs chantiers et pas des images de banque, à contrôler avant la démo. Couleurs du logo non vérifiées (mode 'pastille' par défaut). Services 3-4 reformulés d'après la liste du site. Pages internes (services, galerie) non consultées : l'outil de récupération refusait les URL qui ne venaient pas d'une recherche.",
+   "creation": ""
+  }
+ }
+]
