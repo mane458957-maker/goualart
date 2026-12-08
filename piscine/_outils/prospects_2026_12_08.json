@@ -7,11 +7,7 @@
   "city_sheet": "Kuwait City (Al-Rai)",
   "country": "Kuwait",
   "site": "ghalaq8.com",
-  "phones": [
-   "+965 6999 9137",
-   "+965 2476 2497",
-   "+965 2476 2496"
-  ],
+  "phones": "+965 6999 9137 · +965 2476 2497 · +965 2476 2496",
   "email": "contact@ghalaq8.com",
   "email_other": "",
   "email_verified_on": "https://www.ghalaq8.com/ (accueil, bloc contact)",
@@ -104,10 +100,7 @@
   "city_sheet": "Kuwait",
   "country": "Kuwait",
   "site": "firstpools2000.wixsite.com/website",
-  "phones": [
-   "+965 5536 4778",
-   "+965 5536 5779"
-  ],
+  "phones": "+965 5536 4778 · +965 5536 5779",
   "email": "",
   "email_other": "(masqué sur la fiche Buildeey)",
   "email_verified_on": "",
@@ -192,10 +185,7 @@
   "site": "alkharafipools.com",
   "city_sheet": "Shuwaikh",
   "country": "Kuwait",
-  "phones": [
-   "+965 2481 5096",
-   "+965 9727 7515"
-  ],
+  "phones": "+965 2481 5096 · +965 9727 7515",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Filiale du groupe Al-Kharafi (CA > 2,6 Md$), grand groupe — hors cible.",
@@ -206,9 +196,7 @@
   "site": "",
   "city_sheet": "Manama",
   "country": "Bahrain",
-  "phones": [
-   "8000 8111"
-  ],
+  "phones": "8000 8111",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Division d'Almoayyed Contracting Group (grand groupe diversifié) — hors cible.",
@@ -219,9 +207,7 @@
   "site": "sites.google.com/view/gamelgeneralcontracting",
   "city_sheet": "Égypte",
   "country": "Kuwait",
-  "phones": [
-   "01064069991"
-  ],
+  "phones": "01064069991",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Remonté sur requête Koweït mais numéros égyptiens (01…) — hors zone.",
@@ -232,10 +218,7 @@
   "site": "stayparty.net",
   "city_sheet": "Kuwait",
   "country": "Kuwait",
-  "phones": [
-   "+965 6582 9129",
-   "+965 9416 9636"
-  ],
+  "phones": "+965 6582 9129 · +965 9416 9636",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Page SEO de génération de leads (domaine sans rapport, numéros contradictoires, pas d'adresse) — pas de société identifiable.",
@@ -246,10 +229,7 @@
   "site": "ads-kingss.org",
   "city_sheet": "Kuwait",
   "country": "Kuwait",
-  "phones": [
-   "50818148",
-   "51010575"
-  ],
+  "phones": "50818148 · 51010575",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Pages SEO de « technicien piscines » — pas de société identifiable.",
@@ -260,7 +240,7 @@
   "site": "pumps-heaters-filters-technician.com",
   "city_sheet": "Kuwait",
   "country": "Kuwait",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Page SEO technicien plomberie/fontaines — pas de société identifiable.",
@@ -271,9 +251,7 @@
   "site": "sites.google.com/view/seo4marketing",
   "city_sheet": "Kuwait",
   "country": "Kuwait",
-  "phones": [
-   "69951695"
-  ],
+  "phones": "69951695",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Page Google Sites de spam SEO (liens cimetières, redirections) — pas de société identifiable.",
@@ -284,9 +262,7 @@
   "site": "",
   "city_sheet": "Bahrain",
   "country": "Bahrain",
-  "phones": [
-   "+973 1770 2368"
-  ],
+  "phones": "+973 1770 2368",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Paysagisme/irrigation uniquement, aucune activité piscine mentionnée.",
@@ -297,9 +273,7 @@
   "site": "samnan.com.sa",
   "city_sheet": "Riyad",
   "country": "Saudi",
-  "phones": [
-   "+966 92 002 2255"
-  ],
+  "phones": "+966 92 002 2255",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Filiale piscines d'un conglomérat (Samnan Holding, 10 filiales, 65+ agences) : grand groupe, hors cible.",
@@ -310,9 +284,7 @@
   "site": "",
   "city_sheet": "Riyad",
   "country": "Saudi",
-  "phones": [
-   "0112929300"
-  ],
+  "phones": "0112929300",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Entreprise générale de BTP/électromécanique (fiche muqawil) ; piscines seulement une ligne parmi d'autres, pas un pisciniste.",
@@ -323,7 +295,7 @@
   "site": "",
   "city_sheet": "Riyad",
   "country": "Saudi",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Entreprise générale (fiche muqawil sans téléphone ni site) ; pas un pisciniste, aucun contact.",
@@ -334,7 +306,7 @@
   "site": "",
   "city_sheet": "Riyad",
   "country": "Saudi",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Société agricole/paysagisme depuis 1997 (fiche client Odoo) sans site, téléphone ni email trouvés, pas de piscines.",
@@ -345,9 +317,7 @@
   "site": "sites.google.com/view/swimmingpoolexpert",
   "city_sheet": "Dubaï",
   "country": "UAE",
-  "phones": [
-   "+971 55 227 2835"
-  ],
+  "phones": "+971 55 227 2835",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Hors zone (Dubai Marina, pas Riyad) et page Google Sites type SEO sans réalisations ; gmail swimmingpoolexperts.ae@gmail.com, site swimmingpoolexperts.ae. À voir éventuellement côté Émirats.",
@@ -358,7 +328,7 @@
   "site": "",
   "city_sheet": "Riyad",
   "country": "Saudi",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Simple annonce Haraj d'un particulier, sans nom de société ni téléphone visible : pas d'entreprise identifiable.",
@@ -704,10 +674,7 @@
   "site": "najjar.odoo.com",
   "city_sheet": "—",
   "country": "Oman",
-  "phones": [
-   "+201007010494",
-   "+201220541248"
-  ],
+  "phones": "+201007010494 · +201220541248",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Fabricant fibre de verre basé en Égypte (+20), pas à Oman.",
@@ -718,10 +685,7 @@
   "site": "muscatpools.com",
   "city_sheet": "—",
   "country": "Oman",
-  "phones": [
-   "+356 2158 2761",
-   "+356 79470027"
-  ],
+  "phones": "+356 2158 2761 · +356 79470027",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Société maltaise (+356), « Muscat » est un nom maltais — pas Oman.",
@@ -732,9 +696,7 @@
   "site": "nabil-nasser-sulaiman-al-kindi-trad-cont.odoo.com",
   "city_sheet": "Muscat",
   "country": "Oman",
-  "phones": [
-   "+968 9648 8861"
-  ],
+  "phones": "+968 9648 8861",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Groupe de facility management multi-divisions (nettoyage, déménagement, nuisibles, paysagisme) ; pas de piscines.",
@@ -745,9 +707,7 @@
   "site": "dhofarfmco.com",
   "city_sheet": "Salalah",
   "country": "Oman",
-  "phones": [
-   "+968 77465616"
-  ],
+  "phones": "+968 77465616",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Facility management généraliste à Salalah ; piscine seulement en mot-clé meta, pas constructeur.",
@@ -758,9 +718,7 @@
   "site": "d2cweb.data2cloud.om",
   "city_sheet": "—",
   "country": "Oman",
-  "phones": [
-   "+968 243959"
-  ],
+  "phones": "+968 243959",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Nettoyage / clim / paysagisme, pas de piscines, société non identifiable.",
@@ -771,9 +729,7 @@
   "site": "tuzherlandscape.com",
   "city_sheet": "Muscat",
   "country": "Oman",
-  "phones": [
-   "+968 7255 2577"
-  ],
+  "phones": "+968 7255 2577",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Paysagiste pur (pas de piscines).",
@@ -784,9 +740,7 @@
   "site": "anaamalhaya.com",
   "city_sheet": "Seeb",
   "country": "Oman",
-  "phones": [
-   "+968 9504 4566"
-  ],
+  "phones": "+968 9504 4566",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Paysagiste/pépinière 90+ salariés, pas de piscines.",
@@ -797,9 +751,7 @@
   "site": "",
   "city_sheet": "Seeb",
   "country": "Oman",
-  "phones": [
-   "+968 9441 1312"
-  ],
+  "phones": "+968 9441 1312",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Fiche annuaire atninfo seulement : vendeur d'équipements piscine, ni site, ni email, ni réseaux, ni photos.",
@@ -810,9 +762,7 @@
   "site": "",
   "city_sheet": "Muscat",
   "country": "Oman",
-  "phones": [
-   "+968 98939439"
-  ],
+  "phones": "+968 98939439",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Vendeur de pompes/équipements piscine, pas constructeur ; aucun site ni email.",
@@ -823,9 +773,7 @@
   "site": "",
   "city_sheet": "Seeb",
   "country": "Oman",
-  "phones": [
-   "+968 9934 8320"
-  ],
+  "phones": "+968 9934 8320",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Fiche annuaire vide (centre équestre de Maabilah), activité inconnue, aucun moyen de contact hors téléphone.",
@@ -836,9 +784,7 @@
   "site": "",
   "city_sheet": "Seeb",
   "country": "Oman",
-  "phones": [
-   "+971 5 1827345"
-  ],
+  "phones": "+971 5 1827345",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Fiche annuaire avec numéro émirien, catégorie équipement, aucune info exploitable.",
@@ -849,9 +795,7 @@
   "site": "oman-garden-landscaping.business.site",
   "city_sheet": "Muscat",
   "country": "Oman",
-  "phones": [
-   "+968 9411 8008"
-  ],
+  "phones": "+968 9411 8008",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Catégorie équipements de nettoyage, pas de piscines ; site business.site (fermé).",
@@ -862,9 +806,7 @@
   "site": "",
   "city_sheet": "Dubaï (UAE)",
   "country": "Oman",
-  "phones": [
-   "+971 4 2859950"
-  ],
+  "phones": "+971 4 2859950",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Basé à Dubaï, hors zone Oman.",
@@ -1506,9 +1448,7 @@
   "city_sheet": "Abu Dhabi (Hamdan Street)",
   "country": "UAE",
   "site": "",
-  "phones": [
-   "+971 56 330 0936"
-  ],
+  "phones": "+971 56 330 0936",
   "email": "",
   "email_other": "",
   "email_verified_on": "",
@@ -1591,9 +1531,7 @@
   "city_sheet": "Abu Dhabi (Al Anwar / Mazyad Mall)",
   "country": "UAE",
   "site": "",
-  "phones": [
-   "+971 50 368 1163"
-  ],
+  "phones": "+971 50 368 1163",
   "email": "",
   "email_other": "",
   "email_verified_on": "",
@@ -1676,9 +1614,7 @@
   "city_sheet": "Abu Dhabi (Mussafah M10)",
   "country": "UAE",
   "site": "",
-  "phones": [
-   "+971 56 336 5749"
-  ],
+  "phones": "+971 56 336 5749",
   "email": "",
   "email_other": "",
   "email_verified_on": "",
@@ -1761,10 +1697,7 @@
   "city_sheet": "Abu Dhabi (Mazyad Mall / MBZ)",
   "country": "UAE",
   "site": "",
-  "phones": [
-   "+971 2 565 6501",
-   "+971 56 997 5303"
-  ],
+  "phones": "+971 2 565 6501 · +971 56 997 5303",
   "email": "",
   "email_other": "",
   "email_verified_on": "",
@@ -1847,9 +1780,7 @@
   "city_sheet": "Abu Dhabi (Mussafah)",
   "country": "UAE",
   "site": "",
-  "phones": [
-   "+971 50 951 1572"
-  ],
+  "phones": "+971 50 951 1572",
   "email": "",
   "email_other": "",
   "email_verified_on": "",
@@ -1932,9 +1863,7 @@
   "city_sheet": "Abu Dhabi (Al Danah)",
   "country": "UAE",
   "site": "",
-  "phones": [
-   "+971 2 672 4312"
-  ],
+  "phones": "+971 2 672 4312",
   "email": "",
   "email_other": "",
   "email_verified_on": "",
@@ -2014,7 +1943,7 @@
   "site": "egls.ae",
   "city_sheet": "Abu Dhabi (Al Zahiyah)",
   "country": "UAE",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Paysagisme + installation de piscines (fiche geospatialworld). Site egls.ae non vérifiable (accès bloqué depuis l'outil), aucun téléphone fiable : à revoir manuellement.",
@@ -2025,9 +1954,7 @@
   "site": "",
   "city_sheet": "Abu Dhabi (Tourist Club)",
   "country": "UAE",
-  "phones": [
-   "+971 2 677 0775"
-  ],
+  "phones": "+971 2 677 0775",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Filiale du groupe Belhasa (grand conglomérat multi-divisions).",
@@ -2038,7 +1965,7 @@
   "site": "",
   "city_sheet": "Abu Dhabi (Electra Street)",
   "country": "UAE",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Fiche Yellow Pages sans aucun téléphone ni site : aucun moyen de contact.",
@@ -2049,7 +1976,7 @@
   "site": "",
   "city_sheet": "Abu Dhabi",
   "country": "UAE",
-  "phones": [],
+  "phones": "",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Fiche Yellow Pages sans téléphone ni adresse : aucun moyen de contact.",
@@ -2060,9 +1987,7 @@
   "site": "",
   "city_sheet": "Abu Dhabi (Musaffah 2)",
   "country": "UAE",
-  "phones": [
-   "+971 56 712 0539"
-  ],
+  "phones": "+971 56 712 0539",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Nettoyage de piscines uniquement.",
@@ -2073,9 +1998,7 @@
   "site": "",
   "city_sheet": "Abu Dhabi (Musaffah)",
   "country": "UAE",
-  "phones": [
-   "+971 50 436 5954"
-  ],
+  "phones": "+971 50 436 5954",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Nettoyage de piscines uniquement.",
@@ -2086,10 +2009,7 @@
   "site": "",
   "city_sheet": "Abu Dhabi (Al Muntazah)",
   "country": "UAE",
-  "phones": [
-   "+971 50 166 6910",
-   "+971 2 235 8584"
-  ],
+  "phones": "+971 50 166 6910 · +971 2 235 8584",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Paysagiste/fleuriste ; piscine seulement en équipement, hors cible principale.",
@@ -2100,9 +2020,7 @@
   "site": "",
   "city_sheet": "Dubai",
   "country": "UAE",
-  "phones": [
-   "+971 4 285 9950"
-  ],
+  "phones": "+971 4 285 9950",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Basée à Dubaï (hors zone) et rattachée au groupe Maharaj (email maharajgroup.com).",
@@ -2113,9 +2031,7 @@
   "site": "abianpools.blogspot.com",
   "city_sheet": "Abu Dhabi (Musaffah)",
   "country": "UAE",
-  "phones": [
-   "+971 2 557 1631"
-  ],
+  "phones": "+971 2 557 1631",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Arabian Pools déjà traité (blog SEO).",
@@ -2126,9 +2042,7 @@
   "site": "newtechpools.com",
   "city_sheet": "Dubai",
   "country": "UAE",
-  "phones": [
-   "+971 4 343 6111"
-  ],
+  "phones": "+971 4 343 6111",
   "email": "",
   "verdict": "ECARTE",
   "remark_fr": "Basée à Dubaï, hors zone de cette recherche ; site non examiné (à confier à la zone Dubaï).",
