@@ -21,11 +21,11 @@ def page(g):
 <meta property="og:title" content="{e(g["nom"])} : maquette de site par Goual Studio">
 <meta property="og:image" content="https://studio.goual.fr/garage/{g["slug"]}/apercu.jpg">
 <link rel="stylesheet" href="../base/css/hero.css">
-<link rel="stylesheet" href="../base/css/site.css">
+<link rel="stylesheet" href="../base/css/site.css?v=2">
 <style>:root{{--accent:{g["accent"]}}}</style>
 </head>
 <body>
-<p class="demo" style="margin:0">Maquette proposée par <a href="https://goual.fr">Goual Studio</a>. Ce n’est pas le site officiel de {e(g["nom"])}.</p>
+<p class="demo" style="margin:0">Maquette proposée par <a href="https://goual.fr">Goual Studio</a>. Ce n’est pas le site officiel du garage.</p>
 
 <section class="msh" id="ms-hero" aria-label="{e(g["nom"])}">
   <div class="msh-stage">

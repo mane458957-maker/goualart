@@ -63,3 +63,8 @@ footer a{color:inherit}
   .is-live .msh-texts{top:clamp(7rem,17vh,10rem)}
   .is-live .msh-text h1,.is-live .msh-text h2{font-size:clamp(1.4rem,2.45vw,2.9rem);max-width:17.5em}
 }
+/* Fenêtre presque carrée : le titre reste sous le logo */
+@media (min-aspect-ratio:7/8) and (max-aspect-ratio:11/10){
+  .is-live .msh-texts{top:8rem;bottom:auto}
+  .is-live .msh-text{inset:0 0 auto}
+}
