@@ -68,3 +68,5 @@ footer a{color:inherit}
   .is-live .msh-texts{top:8rem;bottom:auto}
   .is-live .msh-text{inset:0 0 auto}
 }
+.nw{white-space:nowrap}
+@media (max-width:800px){.msh-head{gap:.75rem!important}.msh-head img{max-width:42vw!important}.call{padding:0 .8rem;font-size:.95rem}}
