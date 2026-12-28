@@ -3,6 +3,7 @@ import os,html,urllib.parse
 from garages import G
 from garages_en import G as GE
 from garages_sa import G as GS
+from garages_be import G as GB
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));e=lambda s:html.escape(s,quote=True).replace("&#x27;","’")
 T={"fr":dict(m="maquette Goual Studio",og="maquette de site par Goual Studio",d='Maquette proposée par <a href="https://goual.fr">Goual Studio</a>. Ce n’est pas le site officiel du garage.',a="On trouve la panne",b="On la répare",c="Vous reprenez la route",bref="En bref",et="Et aussi",rdv="Prenez rendez-vous",iti="Voir l’itinéraire",n="Votre nom",t="Votre téléphone",v="Votre véhicule",q="Votre demande",go="Demander un rendez-vous",f="Maquette Goual Studio pour",w="Parler à Goual Studio sur WhatsApp",cr="Crédits",note="Ceci est une maquette : rien n’est envoyé. Sur le vrai site, la demande arrive dans la boîte mail du garage.",wa="33659039438",ph="Classe C 220 d, 2019"),
 "en":dict(m="Goual Studio concept",og="website concept by Goual Studio",d='Concept by <a href="https://goual.fr">Goual Studio</a>. This is not the garage’s official website.',a="We find the fault",b="We fix it",c="You’re back on the road",bref="At a glance",et="Also available",rdv="Book your visit",iti="Get directions",n="Your name",t="Your phone",v="Your car",q="Your request",go="Request an appointment",f="Goual Studio concept for",w="Message Goual Studio on WhatsApp",cr="Credits",note="This is a concept: nothing is sent. On the live website, the request goes to the garage’s inbox.",wa="971503154697",ph="C 200, 2021")}
@@ -23,7 +24,7 @@ def page(g):
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#07090d">
 <title>{e(g["nom"])} | {e(g["h1"])} ({t["m"]})</title>
-<meta property="og:title" content="{e(g["nom"])}: {t["og"]}">
+<meta property="og:title" content="{e(g["nom"])}{" :" if L=="fr" else ":"} {t["og"]}">
 <meta property="og:image" content="https://studio.goual.fr/garage/{g["slug"]}/apercu.jpg">
 <link rel="stylesheet" href="../base/css/hero.css">
 <link rel="stylesheet" href="../base/css/site.css?v=3">
@@ -74,6 +75,6 @@ def page(g):
 </html>
 '''
 if __name__=="__main__":
-    for g in G+GE+GS:
+    for g in G+GE+GS+GB:
         assert os.path.exists(f'{R}/{g["slug"]}/logo.png'),g["slug"]
         open(f'{R}/{g["slug"]}/index.html','w').write(page(g));print(g["slug"])
